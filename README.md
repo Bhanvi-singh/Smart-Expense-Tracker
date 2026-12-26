@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# 💰 Smart Expense Tracker
 
 
@@ -68,3 +69,7 @@ Bhanvi Singh
 
 GitHub: https://github.com/Bhanvi-singh
 
+=======
+# Smart-Expense-Tracker
+A Python-based Smart Expense Tracker built with Streamlit, Pandas, and Matplotlib to manage daily expenses, track monthly spending, and visualize expense analytics through an interactive dashboard.
+>>>>>>> 461054a7892bdc3f10cc24e2dbeffedac8b5096e
